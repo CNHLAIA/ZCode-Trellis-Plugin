@@ -1,3 +1,6 @@
+# 注意 Notice
+如果你用的是最新版的 ZCode，不用安装本插件
+
 # ZCode Trellis Plugin
 
 ZCode 从 3.6.x 到 3.7.x 中的某个版本开始，就以安全策略为理由，禁用了项目级 Hooks，此举导致 Trellis 工作流失效，很容易出现行为偏移。
